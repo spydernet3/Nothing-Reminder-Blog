@@ -33,7 +33,6 @@
 > If you have facing Notification issue try this troubleshoot Steps:
  
 - Turn off all enabled notifications, then turn them back on and refresh the app. Now everything is working fine.
-- Happy Diwali To All 🎉🌹 
 ---
  
 ## 🤝 Contribute or Donate
