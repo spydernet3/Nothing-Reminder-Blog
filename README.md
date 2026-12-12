@@ -6,24 +6,25 @@
 
 ---
  
-## 🚀 Happy To Publish
+## 🚀 Happy To Publish [ 13.9.1 ]
  
-- Now you can import and export user saved data.
-- New fresh UI
-- performance enhancement
-- price tracker support Flipkart products
-- responsive design and handy selection menu.
-- Flipkart and Amazon products tracking
-- new calories tracker feature
-- new insert table option in notes
-- new piggy bank option
-- last backup date option
-- new calories burn feature 
-- performance enhancement
-- Home screen has New look
-- New Preserve last changes settings
-- New default Page set settings
-- Users can now move the added steps up and down
+- Users can now import and export their App data.
+- Introduced a fresh, new UI.
+- Improved overall performance.
+- Added Flipkart product support to the price tracker.
+- Enhanced responsive design with a handy selection menu.
+- Added a new calorie tracker feature.
+- Added a new insert table option in Notes.
+- Added a new piggy bank feature.
+- Added an option to view the last backup date.
+- Added a new calorie burn tracking feature.
+- Added a new "Preserve Last Changes" setting.
+- Added a new "Default Page" setting.
+- Users can now reorder added steps by moving them up and down.
+- Added mind map support for visual note-taking.
+- Added bullet point formatting in note taking.
+- Users can now export notes as images with multiple customization options.
+- Fixed an issue where the note input area expanded outside the screen.
 
 ## How to use
 - visit how to use page for usage instructions 
@@ -42,4 +43,4 @@ We appreciate your support! Reach out through any of these channels:
 - 📧 [**Mail**](mailto:mersalmgblog@gmail.com) | ✈️ [**Telegram**](https://telegram.me/gplat_bot) | 🖥 [**GitHub**](https://github.com/spydernet3)
 ---
  
-Built with ❤️ SpyderNet. Updated 08 Nov 2026
+Built with ❤️ SpyderNet. Updated 12 Dec 2026
