@@ -23,9 +23,10 @@
 - Home screen has New look
 - New Preserve last changes settings
 - New default Page set settings
+- Users can now move the added steps up and down
 
 ## How to use
-- visit how to use page for instructions 
+- visit how to use page for usage instructions 
 ---
   
 ## Note
