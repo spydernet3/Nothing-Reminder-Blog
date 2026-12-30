@@ -1,4 +1,4 @@
-## One App Is = 25 Apps 🔥 | Nothing Reminder
+## One App Is = 30 Apps 🔥 | Nothing Reminder
  
 <p align="center">
   <img src="https://spydernet3.github.io/Nothing-Reminder/assets/icon.png" width="100" alt="Logo">
@@ -6,25 +6,13 @@
 
 ---
  
-## 🚀 Happy To Publish [ 13.9.1 ]
+## 🚀 Happy To Publish [ 13.9.2 ]
  
-- Users can now import and export their App data.
-- Introduced a fresh, new UI.
-- Improved overall performance.
-- Added Flipkart product support to the price tracker.
-- Enhanced responsive design with a handy selection menu.
-- Added a new calorie tracker feature.
-- Added a new insert table option in Notes.
-- Added a new piggy bank feature.
-- Added an option to view the last backup date.
-- Added a new calorie burn tracking feature.
-- Added a new "Preserve Last Changes" setting.
-- Added a new "Default Page" setting.
-- Users can now reorder added steps by moving them up and down.
-- Added mind map support for visual note-taking.
-- Added bullet point formatting in note taking.
-- Users can now export notes as images with multiple customization options.
-- Fixed an issue where the note input area expanded outside the screen.
+- Added Habit tracker feature
+- improved more calculator functions
+- added some more utilities features
+- added New year rewards and wishes
+- overall performance enhancement
 
 ## How to use
 - visit how to use page for usage instructions 
