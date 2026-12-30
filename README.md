@@ -6,7 +6,7 @@
 
 ---
  
-## 🚀 Happy To Publish [ 13.9.2 ]
+## 🚀 Happy To Publish [ 13.9.2 ] 
  
 - Added Habit tracker feature
 - improved more calculator functions
